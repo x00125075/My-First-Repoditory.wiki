@@ -4,7 +4,7 @@
 * Client Requirement's
 * (Life Cycle) [https://en.wikipedia.org/wiki/Software_development_process]
 
-![Google Image](http://sites.psu.edu/leadership/wp-content/uploads/sites/8069/2014/07/google.jpg)![Google Image](http://sites.psu.edu/leadership/wp-content/uploads/sites/8069/2014/07/google.jpg)Welcome to the My-First-Repoditory wiki!
+[![Google Image](http://sites.psu.edu/leadership/wp-content/uploads/sites/8069/2014/07/google.jpg)![Google Image](http://sites.psu.edu/leadership/wp-content/uploads/sites/8069/2014/07/google.jpg)Welcome to the My-First-Repoditory wiki!]
 
 
 # The new TESTS...
